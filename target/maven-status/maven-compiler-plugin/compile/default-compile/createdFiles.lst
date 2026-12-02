@@ -1,0 +1,8 @@
+com\example\wheel\Dtos$SpinRequest.class
+com\example\wheel\Dtos$StateResponse.class
+com\example\wheel\WheelOfFortuneApplication.class
+com\example\wheel\WheelController.class
+com\example\wheel\WheelService.class
+com\example\wheel\Dtos.class
+com\example\wheel\GameState.class
+com\example\wheel\Dtos$SpinResponse.class
